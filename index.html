@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRIME Fitness</title><link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div id="auth" hidden></div>
+<div id="shell" hidden>
+<header class="top"><button id="menuBtn" class="btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button><img src="assets/logo.png" alt="" class="logo-s"><b>PRIME</b></header>
+<div id="scrim"></div>
+<nav id="nav" aria-label="Main">
+<div class="brand"><img src="assets/logo.png" alt="PRIME logo"><span>PRIME<small>Build. Improve. Evolve.</small></span></div>
+<a href="#/home" data-r="home">Home</a><a href="#/log" data-r="log">Log Workout</a><a href="#/history" data-r="history">History</a><a href="#/plans" data-r="plans">Workout Plans</a><a href="#/session" data-r="session">Workout Session</a><a href="#/exercises" data-r="exercises">Exercise Library</a><a href="#/goals" data-r="goals">Goals</a><a href="#/progress" data-r="progress">Progress</a><a href="#/nutrition" data-r="nutrition">Nutrition</a><a href="#/achievements" data-r="achievements">Achievements</a><a href="#/calendar" data-r="calendar">Calendar</a><a href="#/timer" data-r="timer">Rest Timer</a><a href="#/settings" data-r="settings">Settings</a>
+</nav>
+<p id="pv" hidden>Preview mode: saved only in this browser. Add Supabase keys for real accounts.</p>
+<main id="view" tabindex="-1"></main>
+<div id="tabs"><a href="#/home" data-r="home">Home</a><a href="#/plans" data-r="plans">Workouts</a><a href="#/log" data-r="log">Log</a><a href="#/progress" data-r="progress">Progress</a><button id="more" data-r="more">More</button></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body></html>
